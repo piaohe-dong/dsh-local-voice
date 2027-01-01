@@ -14,11 +14,28 @@ DeepSeek Harness（DSH）的本地语音插件：任务开始、结束、需要�
 
 ## 安装
 
+### 从 GitHub 直接安装（推荐）
+
 ```sh
+dsh plugin --profile desktop add github:piaohe-dong/dsh-local-voice
+```
+
+也可以使用完整仓库地址：
+
+```sh
+dsh plugin --profile desktop add https://github.com/piaohe-dong/dsh-local-voice.git
+```
+
+安装在配置目录的 `node_modules` 中，之后照常打开 DSH 的「设置 → 插件 → 本地语音播报」即可。首次安装或改动 `cordis.patch.yml` / `package.json` 的 `dsh` 声明后需要重启 DSH。
+
+### 本地目录安装（开发 / 离线）
+
+```sh
+git clone https://github.com/piaohe-dong/dsh-local-voice.git
 dsh plugin --profile desktop add <本插件目录的绝对路径>
 ```
 
-或在 DSH「设置 → 插件 → 添加插件」中填入目录绝对路径。首次安装或改动 `cordis.patch.yml` / `package.json` 的 `dsh` 声明后需要重启 DSH；之后更新 `index.js`、`lib/*`、`client.js` 可在设置页「高级 → 热重载插件代码」生效。
+或在 DSH「设置 → 插件 → 添加插件」中填入目录绝对路径。之后更新 `index.js`、`lib/*`、`client.js` 可在设置页「高级 → 热重载插件代码」生效。
 
 ## 快速开始
 
