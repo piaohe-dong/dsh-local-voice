@@ -1,0 +1,18 @@
+node_modules/
+*.tgz
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+
+# 模型权重与运行时由下载脚本获取，不入库
+models/
+tools/audio-cpp/
+tools/*.zip
+
+# 用户自己添加的音频与额外提示音素材不入库
+sounds/hints-*/
+sounds/voice-previews/
+voices/*
+!voices/default.wav
+!voices/prompt_text

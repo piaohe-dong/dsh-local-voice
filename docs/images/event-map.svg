@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6b7280"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="330" fill="#ffffff"/>
+
+  <text x="24" y="34" font-size="19" font-weight="700" fill="#111827">DSH 事件 → 语音池 → 播放</text>
+
+  <rect x="24" y="56" width="188" height="212" rx="10" fill="#f3f4f6" stroke="#d1d5db"/>
+  <text x="40" y="80" font-size="13" font-weight="700" fill="#374151">DSH 事件</text>
+
+  <text x="40" y="108" font-size="12.5" fill="#374151">turn/start · 任务开始</text>
+  <text x="40" y="134" font-size="12.5" fill="#374151">approval · 需要授权</text>
+  <text x="40" y="160" font-size="12.5" fill="#374151">question · 需要确认</text>
+  <text x="40" y="186" font-size="12.5" fill="#374151">completed · 任务完成</text>
+  <text x="40" y="212" font-size="12.5" fill="#374151">interrupted · 任务中断</text>
+  <text x="40" y="238" font-size="12.5" fill="#374151">error · 任务出错</text>
+  <text x="40" y="258" font-size="11" fill="#9ca3af">… 全部可在面板里改</text>
+
+  <line x1="220" y1="162" x2="286" y2="162" stroke="#6b7280" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <rect x="294" y="56" width="188" height="212" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="310" y="80" font-size="13" font-weight="700" fill="#1e40af">语音池</text>
+
+  <rect x="310" y="94" width="60" height="30" rx="7" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="340" y="114" font-size="12" fill="#1d4ed8" text-anchor="middle">start</text>
+  <rect x="376" y="94" width="60" height="30" rx="7" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="406" y="114" font-size="12" fill="#1d4ed8" text-anchor="middle">done</text>
+  <rect x="310" y="132" width="60" height="30" rx="7" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="340" y="152" font-size="12" fill="#1d4ed8" text-anchor="middle">approval</text>
+  <rect x="376" y="132" width="60" height="30" rx="7" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="406" y="152" font-size="12" fill="#1d4ed8" text-anchor="middle">question</text>
+  <rect x="310" y="170" width="60" height="30" rx="7" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="340" y="190" font-size="12" fill="#1d4ed8" text-anchor="middle">error</text>
+  <rect x="376" y="170" width="60" height="30" rx="7" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="406" y="190" font-size="12" fill="#1d4ed8" text-anchor="middle">…</text>
+
+  <text x="310" y="226" font-size="11.5" fill="#4b5563">每个池里多条，随机播放</text>
+  <text x="310" y="244" font-size="11.5" fill="#4b5563">（不连续重复同一条）</text>
+
+  <line x1="490" y1="162" x2="556" y2="162" stroke="#6b7280" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <rect x="564" y="56" width="172" height="212" rx="10" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <text x="580" y="80" font-size="13" font-weight="700" fill="#166534">本机播放</text>
+  <text x="580" y="108" font-size="12.5" fill="#14532d">全文朗读</text>
+  <text x="580" y="130" font-size="11.5" fill="#166534">CosyVoice3 零样本克隆</text>
+  <text x="580" y="152" font-size="11.5" fill="#166534">audio.cpp · 本机显卡</text>
+  <text x="580" y="180" font-size="12.5" fill="#14532d">短提示</text>
+  <text x="580" y="202" font-size="11.5" fill="#166534">IndexTTS 2.5 预合成</text>
+  <text x="580" y="230" font-size="11.5" fill="#4b5563">离线 · 不改系统音量</text>
+  <text x="580" y="250" font-size="11.5" fill="#4b5563">不写会话记录</text>
+
+  <text x="24" y="300" font-size="11.5" fill="#6b7280">频率治理：固定会话 · 去抖 · 全局冷却 · 每分钟上限 · 忽略过短回合 · 审批延迟触发</text>
+</svg>

@@ -1,0 +1,4 @@
+{
+  "name": "Local Voice",
+  "description": "Randomly plays pre-synthesized short cues, and reads full replies offline with CosyVoice3 zero-shot voice cloning from your own reference recording."
+}

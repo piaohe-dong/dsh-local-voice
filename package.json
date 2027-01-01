@@ -1,0 +1,64 @@
+{
+    "name":  "dsh-local-voice",
+    "version":  "0.5.1",
+    "description":  "DSH 本地语音播报插件：预合成短提示随机播放，CosyVoice3 零样本克隆音色在本地朗读完整回复。",
+    "type":  "module",
+    "main":  "index.js",
+    "exports":  {
+                    ".":  "./index.js",
+                    "./client":  "./client.js",
+                    "./cordis.patch.yml":  "./cordis.patch.yml",
+                    "./package.json":  "./package.json"
+                },
+    "files":  [
+                  "index.js",
+                  "client.js",
+                  "README.md",
+                  "LICENSE",
+                  "cordis.patch.yml",
+                  "icon.svg",
+                  "lib/",
+                  "scripts/",
+                  "sounds/",
+                  "voices/",
+                  "locale/",
+                  "docs/",
+                  "test/"
+              ],
+    "scripts":  {
+                    "test":  "node --test \"test/*.test.js\"",
+                    "synth:hints":  "python scripts/synth_hints.py",
+                    "fetch:engine":  "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/fetch-engine.ps1",
+                    "read:last":  "node scripts/read-last.mjs"
+                },
+    "engines":  {
+                    "node":  "\u003e=20"
+                },
+    "os":  [
+               "win32"
+           ],
+    "keywords":  [
+                     "dsh",
+                     "deepseek-harness",
+                     "tts",
+                     "voice",
+                     "indextts",
+                     "cosyvoice3",
+                     "audio-cpp",
+                     "zero-shot",
+                     "local-model"
+                 ],
+    "license":  "MIT",
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           },
+                "client":  {
+                               "platform":  "web",
+                               "inject":  [
+                                              "@deepseek-ai/dsh-client-ui-slots",
+                                              "@deepseek-ai/dsh-client-ui-plugin-manager"
+                                          ]
+                           }
+            }
+}
